@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">dp</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+
+    <string name="nav_header_title">Меню</string>
+    <string name="nav_header_subtitle">Справочное приложение для\n гуманитарной помощи</string>
+
+    <string name="humaid">Контакты служб по работе\n с беженцами</string>
+
+    <string name="open">Открыть сайт</string>
+
+    <!--    <string name="api_key"></string>-->
+    <string name="no_news">Нет новостей о гуманитарной помощи</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

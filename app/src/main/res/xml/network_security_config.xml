@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+<!--        Domain != URL. "http" is the protocol. The protocol is never part of the domain.-->
+        <domain includeSubdomains="true">secure.example.com</domain>
+        <domain includeSubdomains="true">cdn.example.com</domain>
+        <domain includeSubdomains="true">bel1-mon-1.cerkov.ru</domain>
+        <trust-anchors>
+<!--            <certificates src="@raw/extracas"/>-->
+            <certificates src="system"/>
+        </trust-anchors>
+    </domain-config>
+
+    <base-config cleartextTrafficPermitted="false"/>
+</network-security-config>
